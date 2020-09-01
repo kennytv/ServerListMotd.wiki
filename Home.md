@@ -1,6 +1,6 @@
 # ServerListMOTD - Set an MOTD as well as your playercount message!
 
-**ServerListMOTD Latest Version: - [![version](https://img.shields.io/badge/version-v1.2.5-blue)](https://github.com/KennyTV/ServerListMotd/releases/tag/v2.1.5)**
+**ServerListMOTD Latest Version: - [![version](https://img.shields.io/github/v/release/KennyTV/ServerListMotd?include_prereleases)](https://github.com/KennyTV/ServerListMotd/releases/tag/v2.1.5)**
 
 ## ServerListMOTD:
 ServerListMOTD was originally created by [KennyTv](https://github.com/KennyTV) for 
